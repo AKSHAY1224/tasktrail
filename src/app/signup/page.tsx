@@ -102,7 +102,7 @@ export default function SignupPage() {
                 </div>
 
                 <div className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md p-8 shadow-sm">
-                    <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Why Dashlance</p>
+                    <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Why TaskTrail</p>
                     <h1 className="mt-3 text-3xl font-semibold text-white">
                         One view for projects, people, and priorities.
                     </h1>

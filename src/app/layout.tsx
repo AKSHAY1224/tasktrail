@@ -15,8 +15,8 @@ const fraunces = Fraunces({
 });
 
 export const metadata: Metadata = {
-  title: "Dashlance - Project Management",
-  description: "Dashlance — a modern project management platform for teams with tasks, projects, and insights.",
+  title: "TaskTrail - Project Management",
+  description: "TaskTrail — a modern project management platform for teams with tasks, projects, and insights.",
 };
 
 export default function RootLayout({

@@ -10,7 +10,7 @@ export default function TopBar() {
                         D
                     </div>
                     <div className="hidden sm:block">
-                        <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Dashlance</p>
+                        <p className="text-xs uppercase tracking-[0.2em] text-slate-500">TaskTrail</p>
                         <p className="text-sm font-semibold text-white">Workspace</p>
                     </div>
                 </div>

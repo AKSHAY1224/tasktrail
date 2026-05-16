@@ -9,7 +9,7 @@ export default function Home() {
             <div className="flex items-center gap-3">
               <div className="h-10 w-10 rounded-2xl bg-gradient-to-br from-blue-500 to-indigo-600 text-white grid place-items-center font-semibold">D</div>
               <div>
-                <p className="text-sm uppercase tracking-[0.2em] text-slate-400">Dashlance</p>
+                <p className="text-sm uppercase tracking-[0.2em] text-slate-400">TaskTrail</p>
                 <p className="text-lg font-semibold">Project Ops Suite</p>
               </div>
             </div>
@@ -24,7 +24,7 @@ export default function Home() {
                 Plan boldly, ship faster, and keep every task visible.
               </h1>
               <p className="max-w-xl text-base text-slate-400 sm:text-lg">
-                Dashlance gives teams a focused project workspace with live status, ownership, and deadlines — all in one clean dashboard.
+                TaskTrail gives teams a focused project workspace with live status, ownership, and deadlines — all in one clean dashboard.
               </p>
             </div>
             <div className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md p-5 shadow-xl sm:p-6">

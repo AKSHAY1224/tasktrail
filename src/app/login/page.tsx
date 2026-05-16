@@ -40,7 +40,7 @@ export default function LoginPage() {
         <div className="min-h-screen bg-[radial-gradient(circle_at_top,#1e3a5f,#0f172a,#0d1117)] px-4 py-12">
             <div className="mx-auto grid w-full max-w-5xl gap-8 lg:grid-cols-[1.1fr_0.9fr]">
                 <div className="rounded-3xl border border-white/10 bg-white/5 backdrop-blur-md p-8 shadow-sm">
-                    <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Dashlance</p>
+                    <p className="text-xs uppercase tracking-[0.2em] text-slate-500">TaskTrail</p>
                     <h1 className="mt-3 text-3xl font-semibold text-white">Welcome back</h1>
                     <p className="mt-2 text-sm text-slate-400">
                         Sign in to continue managing your projects and tasks.

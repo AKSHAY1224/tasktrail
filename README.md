@@ -1,6 +1,6 @@
-# DashLance - Project Ops Suite
+# TaskTrail - Project Ops Suite
 
-DashLance is a project management web app built with Next.js App Router, MongoDB, and NextAuth. It provides a clean team workspace for tracking projects, members, and tasks with role-based access control (RBAC).
+TaskTrail is a project management web app built with Next.js App Router, MongoDB, and NextAuth. It provides a clean team workspace for tracking projects, members, and tasks with role-based access control (RBAC).
 
 ## Features
 

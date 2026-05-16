@@ -13,7 +13,7 @@ export default function Sidebar() {
                     D
                 </div>
                 <div>
-                    <p className="text-xs uppercase tracking-[0.2em] text-slate-500">Dashlance</p>
+                    <p className="text-xs uppercase tracking-[0.2em] text-slate-500">TaskTrail</p>
                     <p className="text-lg font-semibold text-white">Project Ops</p>
                 </div>
             </div>
